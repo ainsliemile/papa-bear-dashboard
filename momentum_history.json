@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-12 21:50",
+    "update_time": "2026-12-13 19:53",
     "spy_1_3_momentum": -5.64,
     "tw_0050_1_3_momentum": -17.1,
     "sox_1_3_momentum": -15.14,
@@ -2196,13 +2196,13 @@
             "CRYPTOCURRENCY": [
                 {
                     "symbol": "ZEC-USD",
-                    "momentum": 8.15,
-                    "price": 739.43
+                    "momentum": 5.19,
+                    "price": 719.17
                 },
                 {
                     "symbol": "LEO-USD",
-                    "momentum": 1.03,
-                    "price": 9.3
+                    "momentum": 4.91,
+                    "price": 9.65
                 },
                 {
                     "symbol": "MNT-USD",
@@ -2211,13 +2211,13 @@
                 },
                 {
                     "symbol": "XAUT-USD",
-                    "momentum": -5.17,
-                    "price": 3705.31
+                    "momentum": -5.12,
+                    "price": 3707.19
                 },
                 {
                     "symbol": "PAXG-USD",
-                    "momentum": -5.29,
-                    "price": 3703.02
+                    "momentum": -5.19,
+                    "price": 3707.0
                 }
             ],
             "ALL_ASSETS": [
@@ -8226,13 +8226,13 @@
         "CRYPTOCURRENCY": [
             {
                 "symbol": "ZEC-USD",
-                "momentum": 8.15,
-                "price": 739.43
+                "momentum": 5.19,
+                "price": 719.17
             },
             {
                 "symbol": "LEO-USD",
-                "momentum": 1.03,
-                "price": 9.3
+                "momentum": 4.91,
+                "price": 9.65
             },
             {
                 "symbol": "MNT-USD",
@@ -8241,83 +8241,83 @@
             },
             {
                 "symbol": "XAUT-USD",
-                "momentum": -5.17,
-                "price": 3705.31
+                "momentum": -5.12,
+                "price": 3707.19
             },
             {
                 "symbol": "PAXG-USD",
-                "momentum": -5.29,
-                "price": 3703.02
-            },
-            {
-                "symbol": "TRX-USD",
-                "momentum": -13.57,
-                "price": 0.27
+                "momentum": -5.19,
+                "price": 3707.0
             },
             {
                 "symbol": "XMR-USD",
-                "momentum": -15.98,
-                "price": 328.41
+                "momentum": -11.48,
+                "price": 345.97
             },
             {
-                "symbol": "BCH-USD",
-                "momentum": -20.22,
-                "price": 184.37
+                "symbol": "TRX-USD",
+                "momentum": -12.39,
+                "price": 0.28
             },
             {
                 "symbol": "LTC-USD",
-                "momentum": -20.41,
-                "price": 38.78
+                "momentum": -17.53,
+                "price": 40.18
+            },
+            {
+                "symbol": "BCH-USD",
+                "momentum": -19.74,
+                "price": 185.48
             },
             {
                 "symbol": "ETH-USD",
-                "momentum": -21.28,
-                "price": 1465.92
+                "momentum": -20.86,
+                "price": 1473.66
             },
             {
                 "symbol": "AVAX-USD",
-                "momentum": -23.51,
-                "price": 5.78
+                "momentum": -22.75,
+                "price": 5.84
             },
             {
                 "symbol": "AR-USD",
-                "momentum": -23.84,
-                "price": 1.91
+                "momentum": -23.53,
+                "price": 1.92
             },
             {
                 "symbol": "LINK-USD",
-                "momentum": -24.2,
-                "price": 7.17
+                "momentum": -23.77,
+                "price": 7.21
             },
             {
                 "symbol": "LUNC-USD",
-                "momentum": -25.63,
+                "momentum": -24.82,
                 "price": 0.0
             },
             {
                 "symbol": "BNB-USD",
-                "momentum": -25.88,
-                "price": 450.19
-            },
-            {
-                "symbol": "ADA-USD",
-                "momentum": -25.98,
-                "price": 0.12
+                "momentum": -25.8,
+                "price": 450.65
             },
             {
                 "symbol": "XLM-USD",
-                "momentum": -26.59,
+                "momentum": -26.39,
                 "price": 0.12
             },
             {
-                "symbol": "BTC-USD",
-                "momentum": -27.02,
-                "price": 47758.19
+                "symbol": "ADA-USD",
+                "momentum": -26.67,
+                "price": 0.12
             },
             {
                 "symbol": "M-USD",
-                "momentum": -27.55,
+                "momentum": -26.68,
                 "price": 0.0
+            },
+            {
+                "symbol": "BTC-USD",
+                "momentum": -27.18,
+                "price": 47657.86
             },
             {
                 "symbol": "SHIB-USD",
@@ -8326,43 +8326,43 @@
             },
             {
                 "symbol": "XRP-USD",
-                "momentum": -29.69,
+                "momentum": -29.75,
                 "price": 0.78
             },
             {
-                "symbol": "SOL-USD",
-                "momentum": -30.82,
-                "price": 57.85
+                "symbol": "RENDER-USD",
+                "momentum": -31.09,
+                "price": 1.06
             },
             {
-                "symbol": "RENDER-USD",
-                "momentum": -31.54,
-                "price": 1.05
+                "symbol": "SOL-USD",
+                "momentum": -31.29,
+                "price": 57.46
             },
             {
                 "symbol": "HBAR-USD",
-                "momentum": -32.58,
+                "momentum": -31.67,
                 "price": 0.05
             },
             {
                 "symbol": "CRO-USD",
-                "momentum": -33.05,
+                "momentum": -33.76,
                 "price": 0.03
             },
             {
                 "symbol": "DOGE-USD",
-                "momentum": -34.24,
+                "momentum": -33.77,
                 "price": 0.05
             },
             {
                 "symbol": "DOT-USD",
-                "momentum": -36.45,
-                "price": 0.54
+                "momentum": -34.63,
+                "price": 0.55
             },
             {
                 "symbol": "ONDO-USD",
-                "momentum": -36.65,
-                "price": 0.22
+                "momentum": -37.01,
+                "price": 0.21
             },
             {
                 "symbol": "TON-USD",
