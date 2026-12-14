@@ -1,9 +1,9 @@
 {
-    "update_time": "2026-12-13 19:53",
+    "update_time": "2026-12-14 20:41",
     "spy_1_3_momentum": -5.64,
-    "tw_0050_1_3_momentum": -17.1,
+    "tw_0050_1_3_momentum": -16.24,
     "sox_1_3_momentum": -15.14,
-    "twii_1_3_momentum": -16.84,
+    "twii_1_3_momentum": -16.36,
     "history": {
         "2026-01": {
             "TW_STOCKS_0050": [
@@ -2088,8 +2088,8 @@
             "TW_STOCKS_0050": [
                 {
                     "symbol": "2466.TW",
-                    "momentum": 220.99,
-                    "price": 371.0
+                    "momentum": 231.37,
+                    "price": 383.0
                 },
                 {
                     "symbol": "1477.TW",
@@ -2098,45 +2098,45 @@
                 },
                 {
                     "symbol": "1476.TW",
-                    "momentum": 24.89,
-                    "price": 394.0
-                },
-                {
-                    "symbol": "3701.TW",
-                    "momentum": 16.93,
-                    "price": 58.5
+                    "momentum": 24.73,
+                    "price": 393.5
                 },
                 {
                     "symbol": "2412.TW",
-                    "momentum": 14.41,
-                    "price": 168.5
+                    "momentum": 14.75,
+                    "price": 169.0
+                },
+                {
+                    "symbol": "2395.TW",
+                    "momentum": 14.34,
+                    "price": 676.0
                 }
             ],
             "TW_ETFS": [
                 {
-                    "symbol": "00632R.TW",
-                    "momentum": 19.62,
-                    "price": 11.99
-                },
-                {
-                    "symbol": "00664R.TW",
-                    "momentum": 19.44,
-                    "price": 1.93
-                },
-                {
-                    "symbol": "00676R.TW",
-                    "momentum": 19.24,
-                    "price": 6.59
-                },
-                {
                     "symbol": "00875.TW",
-                    "momentum": 19.1,
-                    "price": 67.05
+                    "momentum": 20.34,
+                    "price": 67.75
                 },
                 {
                     "symbol": "00686R.TW",
                     "momentum": 18.33,
                     "price": 1.18
+                },
+                {
+                    "symbol": "00632R.TW",
+                    "momentum": 18.13,
+                    "price": 11.84
+                },
+                {
+                    "symbol": "00676R.TW",
+                    "momentum": 17.79,
+                    "price": 6.51
+                },
+                {
+                    "symbol": "00664R.TW",
+                    "momentum": 17.59,
+                    "price": 1.9
                 }
             ],
             "US_STOCKS_SP100": [
@@ -2196,13 +2196,13 @@
             "CRYPTOCURRENCY": [
                 {
                     "symbol": "ZEC-USD",
-                    "momentum": 5.19,
-                    "price": 719.17
+                    "momentum": 3.68,
+                    "price": 708.87
                 },
                 {
                     "symbol": "LEO-USD",
-                    "momentum": 4.91,
-                    "price": 9.65
+                    "momentum": 3.26,
+                    "price": 9.5
                 },
                 {
                     "symbol": "MNT-USD",
@@ -2211,20 +2211,20 @@
                 },
                 {
                     "symbol": "XAUT-USD",
-                    "momentum": -5.12,
-                    "price": 3707.19
+                    "momentum": -5.64,
+                    "price": 3686.91
                 },
                 {
                     "symbol": "PAXG-USD",
-                    "momentum": -5.19,
-                    "price": 3707.0
+                    "momentum": -5.75,
+                    "price": 3685.28
                 }
             ],
             "ALL_ASSETS": [
                 {
                     "symbol": "2466.TW",
-                    "momentum": 220.99,
-                    "price": 371.0
+                    "momentum": 231.37,
+                    "price": 383.0
                 },
                 {
                     "symbol": "BWET",
@@ -2278,8 +2278,8 @@
         "TW_STOCKS_0050": [
             {
                 "symbol": "2466.TW",
-                "momentum": 220.99,
-                "price": 371.0
+                "momentum": 231.37,
+                "price": 383.0
             },
             {
                 "symbol": "1477.TW",
@@ -2288,23 +2288,18 @@
             },
             {
                 "symbol": "1476.TW",
-                "momentum": 24.89,
-                "price": 394.0
-            },
-            {
-                "symbol": "3701.TW",
-                "momentum": 16.93,
-                "price": 58.5
+                "momentum": 24.73,
+                "price": 393.5
             },
             {
                 "symbol": "2412.TW",
-                "momentum": 14.41,
-                "price": 168.5
+                "momentum": 14.75,
+                "price": 169.0
             },
             {
-                "symbol": "2006.TW",
-                "momentum": 13.6,
-                "price": 87.9
+                "symbol": "2395.TW",
+                "momentum": 14.34,
+                "price": 676.0
             },
             {
                 "symbol": "2603.TW",
@@ -2312,139 +2307,144 @@
                 "price": 251.5
             },
             {
+                "symbol": "2006.TW",
+                "momentum": 12.44,
+                "price": 87.0
+            },
+            {
+                "symbol": "3701.TW",
+                "momentum": 12.33,
+                "price": 56.2
+            },
+            {
                 "symbol": "7799.TW",
-                "momentum": 13.07,
-                "price": 512.0
-            },
-            {
-                "symbol": "2395.TW",
-                "momentum": 9.78,
-                "price": 649.0
-            },
-            {
-                "symbol": "5876.TW",
-                "momentum": 8.43,
-                "price": 51.0
+                "momentum": 11.53,
+                "price": 505.0
             },
             {
                 "symbol": "3045.TW",
-                "momentum": 8.2,
-                "price": 128.0
+                "momentum": 9.89,
+                "price": 130.0
             },
             {
-                "symbol": "2207.TW",
-                "momentum": 6.06,
-                "price": 540.0
+                "symbol": "5876.TW",
+                "momentum": 7.79,
+                "price": 50.7
             },
             {
                 "symbol": "2615.TW",
-                "momentum": 5.88,
-                "price": 98.7
-            },
-            {
-                "symbol": "6446.TW",
-                "momentum": 5.86,
-                "price": 1285.0
-            },
-            {
-                "symbol": "1216.TW",
-                "momentum": 5.37,
-                "price": 78.4
-            },
-            {
-                "symbol": "2027.TW",
-                "momentum": 3.93,
-                "price": 45.15
-            },
-            {
-                "symbol": "6919.TW",
-                "momentum": 2.85,
-                "price": 80.3
-            },
-            {
-                "symbol": "1303.TW",
-                "momentum": 2.42,
-                "price": 222.5
-            },
-            {
-                "symbol": "1229.TW",
-                "momentum": 2.33,
-                "price": 41.05
-            },
-            {
-                "symbol": "6505.TW",
-                "momentum": 2.11,
-                "price": 77.5
-            },
-            {
-                "symbol": "2892.TW",
-                "momentum": 1.82,
-                "price": 35.7
-            },
-            {
-                "symbol": "4904.TW",
-                "momentum": 1.76,
-                "price": 105.0
-            },
-            {
-                "symbol": "8464.TW",
-                "momentum": 1.6,
-                "price": 362.5
-            },
-            {
-                "symbol": "2884.TW",
-                "momentum": 1.45,
-                "price": 39.1
-            },
-            {
-                "symbol": "2542.TW",
-                "momentum": 0.92,
-                "price": 38.9
-            },
-            {
-                "symbol": "2609.TW",
-                "momentum": 0.87,
-                "price": 55.2
-            },
-            {
-                "symbol": "3443.TW",
-                "momentum": 0.46,
-                "price": 5915.0
-            },
-            {
-                "symbol": "5880.TW",
-                "momentum": 0.17,
-                "price": 25.45
-            },
-            {
-                "symbol": "4916.TW",
-                "momentum": -0.05,
-                "price": 105.0
-            },
-            {
-                "symbol": "2633.TW",
-                "momentum": -0.19,
-                "price": 25.4
-            },
-            {
-                "symbol": "3023.TW",
-                "momentum": -0.21,
-                "price": 296.5
+                "momentum": 7.27,
+                "price": 100.0
             },
             {
                 "symbol": "3653.TW",
-                "momentum": -0.51,
-                "price": 4720.0
+                "momentum": 5.92,
+                "price": 5025.0
+            },
+            {
+                "symbol": "1216.TW",
+                "momentum": 5.51,
+                "price": 78.5
+            },
+            {
+                "symbol": "2207.TW",
+                "momentum": 5.47,
+                "price": 537.0
+            },
+            {
+                "symbol": "2609.TW",
+                "momentum": 4.16,
+                "price": 57.0
+            },
+            {
+                "symbol": "4904.TW",
+                "momentum": 3.7,
+                "price": 107.0
+            },
+            {
+                "symbol": "2027.TW",
+                "momentum": 2.67,
+                "price": 44.6
+            },
+            {
+                "symbol": "3661.TW",
+                "momentum": 2.57,
+                "price": 4040.0
+            },
+            {
+                "symbol": "2542.TW",
+                "momentum": 2.22,
+                "price": 39.4
+            },
+            {
+                "symbol": "3443.TW",
+                "momentum": 1.65,
+                "price": 5985.0
+            },
+            {
+                "symbol": "1229.TW",
+                "momentum": 1.46,
+                "price": 40.7
+            },
+            {
+                "symbol": "2892.TW",
+                "momentum": 1.25,
+                "price": 35.5
+            },
+            {
+                "symbol": "6919.TW",
+                "momentum": 1.06,
+                "price": 78.9
+            },
+            {
+                "symbol": "2610.TW",
+                "momentum": 1.03,
+                "price": 22.2
+            },
+            {
+                "symbol": "6526.TW",
+                "momentum": 0.84,
+                "price": 725.0
             },
             {
                 "symbol": "2886.TW",
-                "momentum": -0.7,
-                "price": 46.75
+                "momentum": 0.05,
+                "price": 47.1
             },
             {
-                "symbol": "2801.TW",
-                "momentum": -0.72,
-                "price": 25.0
+                "symbol": "5880.TW",
+                "momentum": -0.23,
+                "price": 25.35
+            },
+            {
+                "symbol": "2618.TW",
+                "momentum": -0.24,
+                "price": 44.85
+            },
+            {
+                "symbol": "6446.TW",
+                "momentum": -0.32,
+                "price": 1210.0
+            },
+            {
+                "symbol": "2633.TW",
+                "momentum": -0.39,
+                "price": 25.35
+            },
+            {
+                "symbol": "2880.TW",
+                "momentum": -0.4,
+                "price": 41.75
+            },
+            {
+                "symbol": "9904.TW",
+                "momentum": -0.55,
+                "price": 24.55
+            },
+            {
+                "symbol": "2884.TW",
+                "momentum": -0.76,
+                "price": 38.25
             },
             {
                 "symbol": "2474.TW",
@@ -2452,64 +2452,74 @@
                 "price": 200.5
             },
             {
+                "symbol": "2801.TW",
+                "momentum": -1.51,
+                "price": 24.8
+            },
+            {
                 "symbol": "2413.TW",
-                "momentum": -1.11,
-                "price": 51.6
-            },
-            {
-                "symbol": "9904.TW",
-                "momentum": -1.36,
-                "price": 24.35
-            },
-            {
-                "symbol": "5292.TW",
-                "momentum": -2.48,
-                "price": 204.0
+                "momentum": -1.87,
+                "price": 51.2
             },
             {
                 "symbol": "3005.TW",
-                "momentum": -3.02,
+                "momentum": -2.07,
+                "price": 103.5
+            },
+            {
+                "symbol": "3023.TW",
+                "momentum": -2.23,
+                "price": 290.5
+            },
+            {
+                "symbol": "4916.TW",
+                "momentum": -2.43,
                 "price": 102.5
             },
             {
-                "symbol": "2880.TW",
-                "momentum": -3.26,
-                "price": 40.55
+                "symbol": "2105.TW",
+                "momentum": -2.59,
+                "price": 29.3
             },
             {
                 "symbol": "2912.TW",
-                "momentum": -3.87,
-                "price": 203.5
+                "momentum": -3.4,
+                "price": 204.5
             },
             {
-                "symbol": "6526.TW",
-                "momentum": -3.89,
-                "price": 691.0
+                "symbol": "6505.TW",
+                "momentum": -3.69,
+                "price": 73.1
             },
             {
-                "symbol": "2105.TW",
-                "momentum": -4.08,
-                "price": 28.85
+                "symbol": "5292.TW",
+                "momentum": -3.91,
+                "price": 201.0
             },
             {
-                "symbol": "3661.TW",
-                "momentum": -4.41,
-                "price": 3765.0
+                "symbol": "8464.TW",
+                "momentum": -4.15,
+                "price": 342.0
             },
             {
-                "symbol": "2618.TW",
-                "momentum": -5.02,
-                "price": 42.7
+                "symbol": "2890.TW",
+                "momentum": -4.97,
+                "price": 36.8
             },
             {
-                "symbol": "2357.TW",
-                "momentum": -5.43,
-                "price": 750.0
+                "symbol": "1102.TW",
+                "momentum": -5.05,
+                "price": 32.0
             },
             {
-                "symbol": "2834.TW",
-                "momentum": -5.7,
-                "price": 15.85
+                "symbol": "3044.TW",
+                "momentum": -5.21,
+                "price": 485.5
+            },
+            {
+                "symbol": "1795.TW",
+                "momentum": -5.77,
+                "price": 139.0
             },
             {
                 "symbol": "1101.TW",
@@ -2517,79 +2527,54 @@
                 "price": 23.5
             },
             {
-                "symbol": "3044.TW",
-                "momentum": -5.9,
-                "price": 482.0
-            },
-            {
-                "symbol": "2610.TW",
-                "momentum": -6.02,
-                "price": 20.65
-            },
-            {
                 "symbol": "2845.TW",
                 "momentum": -6.04,
                 "price": 11.75
             },
             {
-                "symbol": "1102.TW",
-                "momentum": -6.09,
-                "price": 31.65
+                "symbol": "2834.TW",
+                "momentum": -6.29,
+                "price": 15.75
             },
             {
-                "symbol": "2890.TW",
-                "momentum": -6.65,
-                "price": 36.15
+                "symbol": "2357.TW",
+                "momentum": -6.44,
+                "price": 742.0
             },
             {
                 "symbol": "1319.TW",
-                "momentum": -7.11,
-                "price": 68.5
-            },
-            {
-                "symbol": "9945.TW",
-                "momentum": -7.21,
-                "price": 24.9
-            },
-            {
-                "symbol": "4938.TW",
-                "momentum": -7.21,
-                "price": 80.1
-            },
-            {
-                "symbol": "6177.TW",
-                "momentum": -7.25,
-                "price": 40.7
-            },
-            {
-                "symbol": "1402.TW",
-                "momentum": -7.29,
-                "price": 25.2
+                "momentum": -6.84,
+                "price": 68.7
             },
             {
                 "symbol": "2385.TW",
-                "momentum": -7.29,
-                "price": 94.5
+                "momentum": -6.9,
+                "price": 94.9
             },
             {
-                "symbol": "2313.TW",
-                "momentum": -7.38,
-                "price": 203.5
+                "symbol": "1402.TW",
+                "momentum": -7.11,
+                "price": 25.25
             },
             {
-                "symbol": "1802.TW",
-                "momentum": -7.77,
-                "price": 59.9
+                "symbol": "1303.TW",
+                "momentum": -7.24,
+                "price": 201.5
+            },
+            {
+                "symbol": "4938.TW",
+                "momentum": -7.33,
+                "price": 80.0
+            },
+            {
+                "symbol": "9945.TW",
+                "momentum": -7.58,
+                "price": 24.8
             },
             {
                 "symbol": "8422.TW",
-                "momentum": -7.78,
-                "price": 22.85
-            },
-            {
-                "symbol": "2885.TW",
-                "momentum": -7.99,
-                "price": 59.4
+                "momentum": -7.98,
+                "price": 22.8
             },
             {
                 "symbol": "2915.TW",
@@ -2597,19 +2582,19 @@
                 "price": 48.6
             },
             {
-                "symbol": "1326.TW",
-                "momentum": -8.18,
-                "price": 57.5
-            },
-            {
                 "symbol": "1301.TW",
-                "momentum": -8.47,
-                "price": 56.0
+                "momentum": -8.31,
+                "price": 56.1
             },
             {
-                "symbol": "8996.TW",
-                "momentum": -8.54,
-                "price": 1215.0
+                "symbol": "6177.TW",
+                "momentum": -8.84,
+                "price": 40.0
+            },
+            {
+                "symbol": "2646.TW",
+                "momentum": -8.85,
+                "price": 18.1
             },
             {
                 "symbol": "2002.TW",
@@ -2617,189 +2602,214 @@
                 "price": 17.1
             },
             {
-                "symbol": "2049.TW",
-                "momentum": -9.9,
-                "price": 287.5
+                "symbol": "2645.TW",
+                "momentum": -9.89,
+                "price": 154.5
             },
             {
-                "symbol": "2353.TW",
-                "momentum": -10.65,
-                "price": 27.45
+                "symbol": "1326.TW",
+                "momentum": -10.1,
+                "price": 56.3
+            },
+            {
+                "symbol": "2885.TW",
+                "momentum": -10.16,
+                "price": 58.0
             },
             {
                 "symbol": "2882.TW",
-                "momentum": -10.78,
-                "price": 93.1
-            },
-            {
-                "symbol": "3231.TW",
-                "momentum": -10.86,
-                "price": 149.0
-            },
-            {
-                "symbol": "2645.TW",
-                "momentum": -11.06,
-                "price": 152.5
+                "momentum": -10.39,
+                "price": 93.5
             },
             {
                 "symbol": "5871.TW",
-                "momentum": -11.73,
-                "price": 92.5
+                "momentum": -10.68,
+                "price": 93.6
             },
             {
-                "symbol": "2838.TW",
-                "momentum": -11.76,
-                "price": 17.8
+                "symbol": "2049.TW",
+                "momentum": -10.99,
+                "price": 284.0
             },
             {
-                "symbol": "2646.TW",
-                "momentum": -11.87,
-                "price": 17.5
+                "symbol": "1802.TW",
+                "momentum": -11.0,
+                "price": 57.8
+            },
+            {
+                "symbol": "2353.TW",
+                "momentum": -11.3,
+                "price": 27.25
+            },
+            {
+                "symbol": "8996.TW",
+                "momentum": -12.3,
+                "price": 1165.0
+            },
+            {
+                "symbol": "3231.TW",
+                "momentum": -12.35,
+                "price": 146.5
+            },
+            {
+                "symbol": "2345.TW",
+                "momentum": -12.45,
+                "price": 1655.0
             },
             {
                 "symbol": "2539.TW",
-                "momentum": -11.98,
-                "price": 27.75
-            },
-            {
-                "symbol": "1795.TW",
-                "momentum": -12.21,
-                "price": 129.5
-            },
-            {
-                "symbol": "2883.TW",
-                "momentum": -12.38,
-                "price": 28.2
-            },
-            {
-                "symbol": "4912.TW",
-                "momentum": -12.45,
-                "price": 75.8
-            },
-            {
-                "symbol": "2812.TW",
-                "momentum": -13.47,
-                "price": 15.3
-            },
-            {
-                "symbol": "3025.TW",
-                "momentum": -13.47,
-                "price": 45.95
+                "momentum": -12.46,
+                "price": 27.6
             },
             {
                 "symbol": "6472.TW",
-                "momentum": -13.61,
-                "price": 307.5
+                "momentum": -12.49,
+                "price": 311.5
             },
             {
-                "symbol": "2258.TW",
-                "momentum": -13.77,
-                "price": 26.3
-            },
-            {
-                "symbol": "2887.TW",
-                "momentum": -13.78,
-                "price": 30.85
-            },
-            {
-                "symbol": "9910.TW",
-                "momentum": -14.12,
-                "price": 54.7
-            },
-            {
-                "symbol": "2881.TW",
-                "momentum": -14.29,
-                "price": 118.5
-            },
-            {
-                "symbol": "2371.TW",
-                "momentum": -14.44,
-                "price": 23.7
+                "symbol": "2838.TW",
+                "momentum": -12.51,
+                "price": 17.65
             },
             {
                 "symbol": "3034.TW",
-                "momentum": -14.47,
-                "price": 429.5
+                "momentum": -12.68,
+                "price": 438.5
             },
             {
-                "symbol": "6191.TW",
-                "momentum": -15.01,
-                "price": 72.1
-            },
-            {
-                "symbol": "1504.TW",
-                "momentum": -15.04,
-                "price": 56.1
-            },
-            {
-                "symbol": "2379.TW",
-                "momentum": -15.14,
-                "price": 643.0
+                "symbol": "2881.TW",
+                "momentum": -12.84,
+                "price": 120.5
             },
             {
                 "symbol": "6285.TW",
-                "momentum": -15.62,
-                "price": 198.0
+                "momentum": -12.85,
+                "price": 204.5
             },
             {
-                "symbol": "2301.TW",
-                "momentum": -15.67,
-                "price": 196.5
+                "symbol": "3025.TW",
+                "momentum": -12.91,
+                "price": 46.25
             },
             {
-                "symbol": "2377.TW",
-                "momentum": -15.71,
-                "price": 119.0
+                "symbol": "4912.TW",
+                "momentum": -13.14,
+                "price": 75.2
             },
             {
-                "symbol": "3706.TW",
-                "momentum": -15.9,
-                "price": 59.5
+                "symbol": "2379.TW",
+                "momentum": -13.29,
+                "price": 657.0
             },
             {
-                "symbol": "1513.TW",
-                "momentum": -15.93,
-                "price": 134.5
-            },
-            {
-                "symbol": "2347.TW",
-                "momentum": -16.39,
-                "price": 70.4
-            },
-            {
-                "symbol": "3036.TW",
-                "momentum": -16.53,
-                "price": 164.0
-            },
-            {
-                "symbol": "2891.TW",
-                "momentum": -16.85,
-                "price": 57.0
-            },
-            {
-                "symbol": "4583.TW",
-                "momentum": -17.08,
-                "price": 370.0
+                "symbol": "2883.TW",
+                "momentum": -13.32,
+                "price": 27.9
             },
             {
                 "symbol": "6691.TW",
-                "momentum": -17.1,
-                "price": 531.0
+                "momentum": -14.44,
+                "price": 548.0
             },
             {
-                "symbol": "2354.TW",
-                "momentum": -17.47,
-                "price": 45.0
+                "symbol": "9910.TW",
+                "momentum": -14.59,
+                "price": 54.4
+            },
+            {
+                "symbol": "2812.TW",
+                "momentum": -14.6,
+                "price": 15.1
+            },
+            {
+                "symbol": "2258.TW",
+                "momentum": -14.75,
+                "price": 26.0
+            },
+            {
+                "symbol": "3706.TW",
+                "momentum": -15.2,
+                "price": 60.0
+            },
+            {
+                "symbol": "3036.TW",
+                "momentum": -15.25,
+                "price": 166.5
+            },
+            {
+                "symbol": "2347.TW",
+                "momentum": -15.44,
+                "price": 71.2
+            },
+            {
+                "symbol": "2371.TW",
+                "momentum": -15.52,
+                "price": 23.4
+            },
+            {
+                "symbol": "2887.TW",
+                "momentum": -15.73,
+                "price": 30.15
+            },
+            {
+                "symbol": "1513.TW",
+                "momentum": -16.24,
+                "price": 134.0
+            },
+            {
+                "symbol": "2313.TW",
+                "momentum": -16.48,
+                "price": 183.5
+            },
+            {
+                "symbol": "2891.TW",
+                "momentum": -16.56,
+                "price": 57.2
             },
             {
                 "symbol": "2382.TW",
-                "momentum": -17.75,
-                "price": 261.5
+                "momentum": -16.65,
+                "price": 265.0
+            },
+            {
+                "symbol": "1504.TW",
+                "momentum": -16.71,
+                "price": 55.0
+            },
+            {
+                "symbol": "2301.TW",
+                "momentum": -16.75,
+                "price": 194.0
+            },
+            {
+                "symbol": "2354.TW",
+                "momentum": -17.29,
+                "price": 45.1
+            },
+            {
+                "symbol": "2377.TW",
+                "momentum": -17.48,
+                "price": 116.5
+            },
+            {
+                "symbol": "6191.TW",
+                "momentum": -17.49,
+                "price": 70.0
             },
             {
                 "symbol": "3702.TW",
-                "momentum": -17.81,
-                "price": 79.8
+                "momentum": -17.61,
+                "price": 80.0
+            },
+            {
+                "symbol": "6205.TW",
+                "momentum": -17.69,
+                "price": 52.1
+            },
+            {
+                "symbol": "1590.TW",
+                "momentum": -17.7,
+                "price": 952.0
             },
             {
                 "symbol": "2451.TW",
@@ -2807,89 +2817,59 @@
                 "price": 218.5
             },
             {
-                "symbol": "1528.TW",
-                "momentum": -18.22,
-                "price": 19.3
-            },
-            {
-                "symbol": "2345.TW",
-                "momentum": -18.8,
-                "price": 1535.0
-            },
-            {
-                "symbol": "6176.TW",
-                "momentum": -19.13,
-                "price": 73.6
+                "symbol": "4583.TW",
+                "momentum": -18.08,
+                "price": 365.5
             },
             {
                 "symbol": "6409.TW",
-                "momentum": -19.26,
-                "price": 709.0
-            },
-            {
-                "symbol": "3008.TW",
-                "momentum": -19.33,
-                "price": 3895.0
-            },
-            {
-                "symbol": "2367.TW",
-                "momentum": -19.35,
-                "price": 35.9
+                "momentum": -18.12,
+                "price": 719.0
             },
             {
                 "symbol": "8454.TW",
-                "momentum": -19.41,
-                "price": 196.5
+                "momentum": -18.38,
+                "price": 199.0
             },
             {
-                "symbol": "1590.TW",
-                "momentum": -19.6,
-                "price": 930.0
-            },
-            {
-                "symbol": "2454.TW",
-                "momentum": -19.78,
-                "price": 3485.0
-            },
-            {
-                "symbol": "4967.TW",
-                "momentum": -19.98,
-                "price": 204.5
-            },
-            {
-                "symbol": "2497.TW",
-                "momentum": -20.28,
-                "price": 33.1
-            },
-            {
-                "symbol": "1605.TW",
-                "momentum": -20.37,
-                "price": 27.8
-            },
-            {
-                "symbol": "6890.TW",
-                "momentum": -20.71,
-                "price": 124.5
+                "symbol": "3008.TW",
+                "momentum": -18.92,
+                "price": 3915.0
             },
             {
                 "symbol": "1503.TW",
-                "momentum": -20.74,
-                "price": 155.5
+                "momentum": -19.46,
+                "price": 158.0
             },
             {
-                "symbol": "6669.TW",
-                "momentum": -20.74,
-                "price": 1400.0
+                "symbol": "5269.TW",
+                "momentum": -19.52,
+                "price": 1070.0
             },
             {
-                "symbol": "1560.TW",
-                "momentum": -20.78,
-                "price": 634.0
+                "symbol": "2497.TW",
+                "momentum": -19.56,
+                "price": 33.4
             },
             {
-                "symbol": "2009.TW",
-                "momentum": -20.89,
-                "price": 28.2
+                "symbol": "3017.TW",
+                "momentum": -20.56,
+                "price": 2335.0
+            },
+            {
+                "symbol": "2454.TW",
+                "momentum": -20.59,
+                "price": 3450.0
+            },
+            {
+                "symbol": "7750.TW",
+                "momentum": -20.73,
+                "price": 1325.0
+            },
+            {
+                "symbol": "1528.TW",
+                "momentum": -20.76,
+                "price": 18.7
             },
             {
                 "symbol": "3533.TW",
@@ -2897,381 +2877,386 @@
                 "price": 1410.0
             },
             {
-                "symbol": "3006.TW",
-                "momentum": -21.21,
-                "price": 183.5
+                "symbol": "6669.TW",
+                "momentum": -21.03,
+                "price": 1395.0
             },
             {
-                "symbol": "5434.TW",
-                "momentum": -21.77,
-                "price": 394.5
+                "symbol": "1605.TW",
+                "momentum": -21.09,
+                "price": 27.55
             },
             {
-                "symbol": "6282.TW",
-                "momentum": -21.89,
-                "price": 32.5
-            },
-            {
-                "symbol": "3017.TW",
-                "momentum": -22.26,
-                "price": 2285.0
-            },
-            {
-                "symbol": "6205.TW",
-                "momentum": -22.35,
-                "price": 49.15
-            },
-            {
-                "symbol": "8271.TW",
-                "momentum": -22.46,
-                "price": 138.0
-            },
-            {
-                "symbol": "2495.TW",
-                "momentum": -22.82,
-                "price": 27.8
-            },
-            {
-                "symbol": "5269.TW",
-                "momentum": -22.91,
-                "price": 1025.0
-            },
-            {
-                "symbol": "2383.TW",
-                "momentum": -23.27,
-                "price": 3590.0
-            },
-            {
-                "symbol": "1519.TW",
-                "momentum": -23.29,
-                "price": 483.0
+                "symbol": "6176.TW",
+                "momentum": -21.22,
+                "price": 71.7
             },
             {
                 "symbol": "3711.TW",
-                "momentum": -23.52,
-                "price": 490.0
+                "momentum": -21.33,
+                "price": 504.0
+            },
+            {
+                "symbol": "5434.TW",
+                "momentum": -21.48,
+                "price": 396.0
+            },
+            {
+                "symbol": "1560.TW",
+                "momentum": -21.53,
+                "price": 628.0
+            },
+            {
+                "symbol": "2383.TW",
+                "momentum": -21.77,
+                "price": 3660.0
+            },
+            {
+                "symbol": "2009.TW",
+                "momentum": -22.01,
+                "price": 27.8
+            },
+            {
+                "symbol": "6282.TW",
+                "momentum": -22.25,
+                "price": 32.35
+            },
+            {
+                "symbol": "2367.TW",
+                "momentum": -22.5,
+                "price": 34.5
+            },
+            {
+                "symbol": "2495.TW",
+                "momentum": -22.54,
+                "price": 27.9
+            },
+            {
+                "symbol": "6890.TW",
+                "momentum": -22.62,
+                "price": 121.5
+            },
+            {
+                "symbol": "1519.TW",
+                "momentum": -22.89,
+                "price": 485.5
+            },
+            {
+                "symbol": "4967.TW",
+                "momentum": -22.92,
+                "price": 197.0
+            },
+            {
+                "symbol": "8271.TW",
+                "momentum": -24.14,
+                "price": 135.0
             },
             {
                 "symbol": "3324.TWO",
-                "momentum": -24.1,
-                "price": 816.0
-            },
-            {
-                "symbol": "2404.TW",
-                "momentum": -24.64,
-                "price": 880.0
-            },
-            {
-                "symbol": "8131.TW",
-                "momentum": -25.01,
-                "price": 45.2
+                "momentum": -24.84,
+                "price": 808.0
             },
             {
                 "symbol": "2324.TW",
-                "momentum": -25.47,
-                "price": 24.2
-            },
-            {
-                "symbol": "7750.TW",
-                "momentum": -25.51,
-                "price": 1245.0
+                "momentum": -26.09,
+                "price": 24.0
             },
             {
                 "symbol": "2356.TW",
-                "momentum": -25.57,
-                "price": 39.95
+                "momentum": -26.5,
+                "price": 39.45
             },
             {
                 "symbol": "2402.TW",
-                "momentum": -26.07,
-                "price": 39.1
+                "momentum": -27.02,
+                "price": 38.6
+            },
+            {
+                "symbol": "3006.TW",
+                "momentum": -27.23,
+                "price": 169.5
+            },
+            {
+                "symbol": "2404.TW",
+                "momentum": -27.55,
+                "price": 846.0
+            },
+            {
+                "symbol": "8131.TW",
+                "momentum": -27.58,
+                "price": 43.65
             },
             {
                 "symbol": "3030.TW",
-                "momentum": -26.17,
-                "price": 199.5
-            },
-            {
-                "symbol": "6805.TW",
-                "momentum": -26.54,
-                "price": 1405.0
+                "momentum": -28.02,
+                "price": 194.5
             },
             {
                 "symbol": "1514.TW",
-                "momentum": -27.09,
-                "price": 71.8
-            },
-            {
-                "symbol": "3167.TW",
-                "momentum": -27.95,
-                "price": 558.0
-            },
-            {
-                "symbol": "6139.TW",
-                "momentum": -27.96,
-                "price": 535.0
+                "momentum": -28.41,
+                "price": 70.5
             },
             {
                 "symbol": "8438.TW",
-                "momentum": -28.01,
-                "price": 50.4
-            },
-            {
-                "symbol": "2409.TW",
-                "momentum": -28.11,
-                "price": 22.65
-            },
-            {
-                "symbol": "2408.TW",
-                "momentum": -28.31,
-                "price": 303.0
-            },
-            {
-                "symbol": "2376.TW",
                 "momentum": -28.43,
-                "price": 226.0
-            },
-            {
-                "symbol": "6937.TW",
-                "momentum": -28.72,
-                "price": 174.0
-            },
-            {
-                "symbol": "1727.TW",
-                "momentum": -29.26,
-                "price": 61.7
+                "price": 50.1
             },
             {
                 "symbol": "3530.TW",
-                "momentum": -29.38,
-                "price": 38.3
-            },
-            {
-                "symbol": "6640.TWO",
-                "momentum": -29.45,
-                "price": 633.0
-            },
-            {
-                "symbol": "6239.TW",
-                "momentum": -29.92,
-                "price": 189.5
-            },
-            {
-                "symbol": "6770.TW",
                 "momentum": -29.93,
-                "price": 47.25
+                "price": 38.0
             },
             {
-                "symbol": "3257.TW",
-                "momentum": -30.17,
-                "price": 33.2
+                "symbol": "6805.TW",
+                "momentum": -29.94,
+                "price": 1340.0
+            },
+            {
+                "symbol": "6139.TW",
+                "momentum": -29.98,
+                "price": 520.0
             },
             {
                 "symbol": "6415.TW",
-                "momentum": -30.59,
-                "price": 297.0
+                "momentum": -30.0,
+                "price": 299.5
             },
             {
-                "symbol": "2329.TW",
-                "momentum": -31.14,
-                "price": 28.9
+                "symbol": "3257.TW",
+                "momentum": -31.01,
+                "price": 32.8
+            },
+            {
+                "symbol": "6239.TW",
+                "momentum": -31.03,
+                "price": 186.5
+            },
+            {
+                "symbol": "2409.TW",
+                "momentum": -31.13,
+                "price": 21.7
+            },
+            {
+                "symbol": "6937.TW",
+                "momentum": -31.18,
+                "price": 168.0
+            },
+            {
+                "symbol": "1727.TW",
+                "momentum": -31.67,
+                "price": 59.6
+            },
+            {
+                "symbol": "6770.TW",
+                "momentum": -31.78,
+                "price": 46.0
             },
             {
                 "symbol": "2059.TW",
-                "momentum": -31.3,
-                "price": 5875.0
+                "momentum": -31.83,
+                "price": 5830.0
             },
             {
                 "symbol": "5484.TW",
-                "momentum": -31.6,
-                "price": 23.7
+                "momentum": -32.18,
+                "price": 23.5
             },
             {
-                "symbol": "6789.TW",
-                "momentum": -31.86,
-                "price": 296.0
+                "symbol": "2408.TW",
+                "momentum": -32.21,
+                "price": 286.5
+            },
+            {
+                "symbol": "3167.TW",
+                "momentum": -32.6,
+                "price": 522.0
+            },
+            {
+                "symbol": "2329.TW",
+                "momentum": -32.93,
+                "price": 28.15
+            },
+            {
+                "symbol": "6640.TWO",
+                "momentum": -33.68,
+                "price": 595.0
             },
             {
                 "symbol": "8110.TW",
-                "momentum": -31.92,
-                "price": 29.85
+                "momentum": -33.75,
+                "price": 29.05
             },
             {
-                "symbol": "6257.TW",
-                "momentum": -32.6,
-                "price": 137.0
+                "symbol": "2376.TW",
+                "momentum": -33.81,
+                "price": 209.0
             },
             {
-                "symbol": "6442.TW",
-                "momentum": -32.72,
-                "price": 898.0
-            },
-            {
-                "symbol": "2399.TW",
-                "momentum": -33.7,
-                "price": 27.75
+                "symbol": "6789.TW",
+                "momentum": -33.93,
+                "price": 287.0
             },
             {
                 "symbol": "6781.TW",
-                "momentum": -34.0,
-                "price": 602.0
+                "momentum": -34.33,
+                "price": 599.0
             },
             {
-                "symbol": "3090.TW",
-                "momentum": -34.21,
-                "price": 110.0
+                "symbol": "6442.TW",
+                "momentum": -34.82,
+                "price": 870.0
             },
             {
                 "symbol": "2233.TW",
-                "momentum": -34.41,
-                "price": 91.7
+                "momentum": -34.84,
+                "price": 91.1
+            },
+            {
+                "symbol": "6257.TW",
+                "momentum": -35.06,
+                "price": 132.0
             },
             {
                 "symbol": "2303.TW",
-                "momentum": -34.47,
-                "price": 83.4
-            },
-            {
-                "symbol": "2344.TW",
-                "momentum": -34.84,
-                "price": 101.0
-            },
-            {
-                "symbol": "6196.TW",
-                "momentum": -34.87,
-                "price": 313.0
+                "momentum": -35.18,
+                "price": 82.5
             },
             {
                 "symbol": "3037.TW",
-                "momentum": -35.65,
-                "price": 604.0
+                "momentum": -35.55,
+                "price": 605.0
             },
             {
-                "symbol": "2493.TW",
-                "momentum": -35.93,
-                "price": 122.0
-            },
-            {
-                "symbol": "4958.TW",
-                "momentum": -36.09,
-                "price": 310.0
-            },
-            {
-                "symbol": "6209.TW",
-                "momentum": -36.23,
-                "price": 47.45
-            },
-            {
-                "symbol": "2449.TW",
-                "momentum": -36.45,
-                "price": 163.5
-            },
-            {
-                "symbol": "2467.TW",
-                "momentum": -36.5,
-                "price": 261.5
+                "symbol": "2399.TW",
+                "momentum": -35.97,
+                "price": 26.8
             },
             {
                 "symbol": "3665.TW",
-                "momentum": -36.97,
-                "price": 1295.0
+                "momentum": -36.0,
+                "price": 1315.0
+            },
+            {
+                "symbol": "6196.TW",
+                "momentum": -36.84,
+                "price": 303.5
+            },
+            {
+                "symbol": "3090.TW",
+                "momentum": -37.5,
+                "price": 104.5
+            },
+            {
+                "symbol": "2344.TW",
+                "momentum": -37.81,
+                "price": 96.4
+            },
+            {
+                "symbol": "2449.TW",
+                "momentum": -38.2,
+                "price": 159.0
+            },
+            {
+                "symbol": "2493.TW",
+                "momentum": -38.56,
+                "price": 117.0
+            },
+            {
+                "symbol": "6209.TW",
+                "momentum": -38.71,
+                "price": 45.6
             },
             {
                 "symbol": "3481.TW",
-                "momentum": -37.02,
-                "price": 30.95
+                "momentum": -39.67,
+                "price": 29.65
             },
             {
-                "symbol": "8028.TW",
-                "momentum": -39.16,
-                "price": 143.5
+                "symbol": "4958.TW",
+                "momentum": -40.94,
+                "price": 286.5
             },
             {
-                "symbol": "4722.TW",
-                "momentum": -39.46,
-                "price": 95.4
-            },
-            {
-                "symbol": "6515.TW",
-                "momentum": -39.69,
-                "price": 3175.0
+                "symbol": "2467.TW",
+                "momentum": -40.99,
+                "price": 243.0
             },
             {
                 "symbol": "2360.TW",
-                "momentum": -39.99,
-                "price": 1010.0
+                "momentum": -41.12,
+                "price": 991.0
+            },
+            {
+                "symbol": "4722.TW",
+                "momentum": -41.37,
+                "price": 92.4
+            },
+            {
+                "symbol": "6515.TW",
+                "momentum": -41.49,
+                "price": 3080.0
             },
             {
                 "symbol": "2327.TW",
-                "momentum": -40.61,
-                "price": 331.0
-            },
-            {
-                "symbol": "8021.TW",
-                "momentum": -41.29,
-                "price": 239.5
+                "momentum": -41.86,
+                "price": 324.0
             },
             {
                 "symbol": "2368.TW",
-                "momentum": -41.54,
-                "price": 648.0
+                "momentum": -42.26,
+                "price": 640.0
+            },
+            {
+                "symbol": "8028.TW",
+                "momentum": -42.34,
+                "price": 136.0
             },
             {
                 "symbol": "7769.TW",
-                "momentum": -41.72,
-                "price": 2750.0
-            },
-            {
-                "symbol": "3131.TWO",
-                "momentum": -42.82,
-                "price": 1320.0
+                "momentum": -43.1,
+                "price": 2685.0
             },
             {
                 "symbol": "6531.TW",
-                "momentum": -43.12,
-                "price": 438.0
+                "momentum": -44.16,
+                "price": 430.0
+            },
+            {
+                "symbol": "8021.TW",
+                "momentum": -45.34,
+                "price": 223.0
+            },
+            {
+                "symbol": "3131.TWO",
+                "momentum": -45.85,
+                "price": 1250.0
             },
             {
                 "symbol": "3189.TW",
-                "momentum": -44.68,
-                "price": 427.5
+                "momentum": -45.91,
+                "price": 418.0
             },
             {
                 "symbol": "8210.TW",
-                "momentum": -45.24,
-                "price": 410.0
+                "momentum": -46.64,
+                "price": 399.5
             },
             {
                 "symbol": "8046.TW",
-                "momentum": -46.01,
-                "price": 553.0
+                "momentum": -49.62,
+                "price": 516.0
             },
             {
                 "symbol": "4764.TW",
-                "momentum": -46.23,
-                "price": 83.6
+                "momentum": -49.7,
+                "price": 78.2
             }
         ],
         "TW_ETFS": [
             {
-                "symbol": "00632R.TW",
-                "momentum": 19.62,
-                "price": 11.99
-            },
-            {
-                "symbol": "00664R.TW",
-                "momentum": 19.44,
-                "price": 1.93
-            },
-            {
-                "symbol": "00676R.TW",
-                "momentum": 19.24,
-                "price": 6.59
-            },
-            {
                 "symbol": "00875.TW",
-                "momentum": 19.1,
-                "price": 67.05
+                "momentum": 20.34,
+                "price": 67.75
             },
             {
                 "symbol": "00686R.TW",
@@ -3279,29 +3264,34 @@
                 "price": 1.18
             },
             {
-                "symbol": "00715L.TW",
-                "momentum": 17.35,
-                "price": 57.5
+                "symbol": "00632R.TW",
+                "momentum": 18.13,
+                "price": 11.84
+            },
+            {
+                "symbol": "00676R.TW",
+                "momentum": 17.79,
+                "price": 6.51
+            },
+            {
+                "symbol": "00664R.TW",
+                "momentum": 17.59,
+                "price": 1.9
             },
             {
                 "symbol": "00653L.TW",
-                "momentum": 12.31,
-                "price": 51.7
+                "momentum": 14.27,
+                "price": 52.6
             },
             {
-                "symbol": "00671R.TW",
-                "momentum": 11.89,
-                "price": 2.75
+                "symbol": "00715L.TW",
+                "momentum": 12.45,
+                "price": 55.1
             },
             {
                 "symbol": "00652.TW",
-                "momentum": 10.84,
-                "price": 37.34
-            },
-            {
-                "symbol": "00960.TW",
-                "momentum": 10.1,
-                "price": 21.58
+                "momentum": 11.88,
+                "price": 37.69
             },
             {
                 "symbol": "00656R.TW",
@@ -3310,108 +3300,103 @@
             },
             {
                 "symbol": "00638R.TW",
-                "momentum": 9.42,
-                "price": 7.54
+                "momentum": 9.56,
+                "price": 7.55
             },
             {
-                "symbol": "00634R.TW",
-                "momentum": 8.18,
-                "price": 3.48
+                "symbol": "00671R.TW",
+                "momentum": 9.45,
+                "price": 2.69
+            },
+            {
+                "symbol": "00960.TW",
+                "momentum": 8.98,
+                "price": 21.36
             },
             {
                 "symbol": "00678.TW",
-                "momentum": 8.04,
-                "price": 47.22
+                "momentum": 8.59,
+                "price": 47.46
             },
             {
-                "symbol": "00674R.TW",
-                "momentum": 7.79,
-                "price": 33.51
+                "symbol": "00634R.TW",
+                "momentum": 7.87,
+                "price": 3.47
             },
             {
                 "symbol": "00683L.TW",
-                "momentum": 7.41,
-                "price": 24.38
+                "momentum": 6.97,
+                "price": 24.28
             },
             {
                 "symbol": "00648R.TW",
-                "momentum": 7.17,
-                "price": 4.31
+                "momentum": 6.18,
+                "price": 4.27
+            },
+            {
+                "symbol": "00674R.TW",
+                "momentum": 6.06,
+                "price": 32.97
             },
             {
                 "symbol": "00669R.TW",
-                "momentum": 6.34,
-                "price": 5.73
-            },
-            {
-                "symbol": "00897.TW",
-                "momentum": 5.23,
-                "price": 13.71
+                "momentum": 5.97,
+                "price": 5.71
             },
             {
                 "symbol": "00641R.TW",
-                "momentum": 4.68,
-                "price": 3.91
+                "momentum": 4.95,
+                "price": 3.92
             },
             {
-                "symbol": "00682U.TW",
-                "momentum": 4.11,
-                "price": 21.9
-            },
-            {
-                "symbol": "00642U.TW",
-                "momentum": 4.08,
-                "price": 28.57
-            },
-            {
-                "symbol": "00651R.TW",
-                "momentum": 4.05,
-                "price": 5.85
-            },
-            {
-                "symbol": "00702.TW",
-                "momentum": 4.05,
-                "price": 25.52
-            },
-            {
-                "symbol": "00865B.TW",
-                "momentum": 3.64,
-                "price": 51.25
-            },
-            {
-                "symbol": "00882.TW",
-                "momentum": 3.56,
-                "price": 15.25
+                "symbol": "00897.TW",
+                "momentum": 4.7,
+                "price": 13.64
             },
             {
                 "symbol": "00956.TW",
-                "momentum": 3.38,
-                "price": 13.18
+                "momentum": 4.01,
+                "price": 13.26
             },
             {
-                "symbol": "00985B.TW",
-                "momentum": 3.17,
-                "price": 10.41
+                "symbol": "00865B.TW",
+                "momentum": 3.84,
+                "price": 51.35
             },
             {
-                "symbol": "00775B.TW",
-                "momentum": 2.85,
-                "price": 31.82
+                "symbol": "00682U.TW",
+                "momentum": 3.54,
+                "price": 21.78
             },
             {
-                "symbol": "00945B.TW",
-                "momentum": 2.52,
-                "price": 14.56
-            },
-            {
-                "symbol": "00666R.TW",
-                "momentum": 2.47,
-                "price": 10.06
+                "symbol": "00651R.TW",
+                "momentum": 3.52,
+                "price": 5.82
             },
             {
                 "symbol": "00714.TW",
-                "momentum": 2.31,
-                "price": 22.08
+                "momentum": 3.28,
+                "price": 22.29
+            },
+            {
+                "symbol": "00985B.TW",
+                "momentum": 3.27,
+                "price": 10.42
+            },
+            {
+                "symbol": "00702.TW",
+                "momentum": 2.87,
+                "price": 25.23
+            },
+            {
+                "symbol": "00775B.TW",
+                "momentum": 2.66,
+                "price": 31.76
+            },
+            {
+                "symbol": "00945B.TW",
+                "momentum": 2.59,
+                "price": 14.57
             },
             {
                 "symbol": "00707R.TW",
@@ -3419,144 +3404,204 @@
                 "price": 33.02
             },
             {
+                "symbol": "00666R.TW",
+                "momentum": 2.16,
+                "price": 10.03
+            },
+            {
                 "symbol": "00983D.TW",
                 "momentum": 2.08,
                 "price": 9.95
             },
             {
+                "symbol": "00949.TW",
+                "momentum": 1.94,
+                "price": 19.11
+            },
+            {
+                "symbol": "00642U.TW",
+                "momentum": 1.86,
+                "price": 27.96
+            },
+            {
                 "symbol": "00693U.TW",
-                "momentum": 1.98,
-                "price": 22.88
+                "momentum": 1.85,
+                "price": 22.85
             },
             {
                 "symbol": "00953B.TW",
-                "momentum": 1.72,
-                "price": 9.56
-            },
-            {
-                "symbol": "00710B.TW",
-                "momentum": 1.45,
-                "price": 18.95
-            },
-            {
-                "symbol": "00982D.TW",
-                "momentum": 1.35,
-                "price": 9.67
-            },
-            {
-                "symbol": "00949.TW",
-                "momentum": 1.08,
-                "price": 18.95
-            },
-            {
-                "symbol": "00688L.TW",
-                "momentum": 0.87,
-                "price": 6.42
-            },
-            {
-                "symbol": "00689R.TW",
-                "momentum": 0.79,
-                "price": 23.06
-            },
-            {
-                "symbol": "00700.TW",
-                "momentum": 0.78,
-                "price": 16.28
-            },
-            {
-                "symbol": "00680L.TW",
-                "momentum": 0.74,
-                "price": 6.44
-            },
-            {
-                "symbol": "006206.TW",
-                "momentum": 0.61,
-                "price": 37.83
-            },
-            {
-                "symbol": "00711B.TW",
-                "momentum": 0.43,
-                "price": 15.5
+                "momentum": 1.61,
+                "price": 9.55
             },
             {
                 "symbol": "00916.TW",
-                "momentum": 0.17,
-                "price": 26.67
+                "momentum": 1.56,
+                "price": 27.04
             },
             {
-                "symbol": "00681R.TW",
-                "momentum": 0.11,
-                "price": 21.89
+                "symbol": "00710B.TW",
+                "momentum": 1.4,
+                "price": 18.94
+            },
+            {
+                "symbol": "00700.TW",
+                "momentum": 1.33,
+                "price": 16.37
+            },
+            {
+                "symbol": "00882.TW",
+                "momentum": 1.25,
+                "price": 14.91
+            },
+            {
+                "symbol": "00982D.TW",
+                "momentum": 1.14,
+                "price": 9.65
             },
             {
                 "symbol": "00908.TW",
-                "momentum": -0.18,
-                "price": 14.75
+                "momentum": 1.1,
+                "price": 14.94
             },
             {
-                "symbol": "00917.TW",
-                "momentum": -0.29,
-                "price": 22.54
-            },
-            {
-                "symbol": "00984D.TW",
-                "momentum": -0.69,
-                "price": 9.51
-            },
-            {
-                "symbol": "00709.TW",
-                "momentum": -0.69,
-                "price": 39.37
-            },
-            {
-                "symbol": "00898.TW",
-                "momentum": -0.8,
-                "price": 10.57
-            },
-            {
-                "symbol": "00963.TW",
-                "momentum": -1.46,
-                "price": 12.11
+                "symbol": "00689R.TW",
+                "momentum": 1.0,
+                "price": 23.11
             },
             {
                 "symbol": "00926.TW",
-                "momentum": -1.7,
-                "price": 25.4
+                "momentum": 0.93,
+                "price": 26.08
             },
             {
-                "symbol": "00701.TW",
-                "momentum": -1.73,
-                "price": 38.57
+                "symbol": "00688L.TW",
+                "momentum": 0.72,
+                "price": 6.41
             },
             {
-                "symbol": "00771.TW",
-                "momentum": -1.94,
-                "price": 14.6
+                "symbol": "006206.TW",
+                "momentum": 0.67,
+                "price": 37.85
             },
             {
-                "symbol": "006205.TW",
-                "momentum": -2.26,
-                "price": 39.33
+                "symbol": "00681R.TW",
+                "momentum": 0.61,
+                "price": 22.0
             },
             {
-                "symbol": "00668.TW",
-                "momentum": -2.35,
-                "price": 59.3
+                "symbol": "00680L.TW",
+                "momentum": 0.58,
+                "price": 6.43
             },
             {
-                "symbol": "00713.TW",
-                "momentum": -2.53,
-                "price": 59.1
+                "symbol": "00711B.TW",
+                "momentum": 0.23,
+                "price": 15.47
             },
             {
                 "symbol": "009817.TW",
-                "momentum": -2.53,
-                "price": 8.23
+                "momentum": -0.17,
+                "price": 8.43
+            },
+            {
+                "symbol": "00917.TW",
+                "momentum": -0.2,
+                "price": 22.56
+            },
+            {
+                "symbol": "00984D.TW",
+                "momentum": -0.48,
+                "price": 9.53
+            },
+            {
+                "symbol": "00709.TW",
+                "momentum": -1.32,
+                "price": 39.12
+            },
+            {
+                "symbol": "00898.TW",
+                "momentum": -1.36,
+                "price": 10.51
+            },
+            {
+                "symbol": "00701.TW",
+                "momentum": -1.53,
+                "price": 38.65
+            },
+            {
+                "symbol": "00963.TW",
+                "momentum": -1.78,
+                "price": 12.07
+            },
+            {
+                "symbol": "00668.TW",
+                "momentum": -1.86,
+                "price": 59.6
+            },
+            {
+                "symbol": "006205.TW",
+                "momentum": -2.14,
+                "price": 39.38
+            },
+            {
+                "symbol": "00713.TW",
+                "momentum": -2.28,
+                "price": 59.25
+            },
+            {
+                "symbol": "00757.TW",
+                "momentum": -2.39,
+                "price": 129.65
+            },
+            {
+                "symbol": "00771.TW",
+                "momentum": -2.41,
+                "price": 14.53
             },
             {
                 "symbol": "00703.TW",
-                "momentum": -3.19,
-                "price": 17.55
+                "momentum": -2.52,
+                "price": 17.67
+            },
+            {
+                "symbol": "00673R.TW",
+                "momentum": -2.7,
+                "price": 11.9
+            },
+            {
+                "symbol": "00907.TW",
+                "momentum": -2.71,
+                "price": 16.18
+            },
+            {
+                "symbol": "00646.TW",
+                "momentum": -2.79,
+                "price": 73.9
+            },
+            {
+                "symbol": "00660.TW",
+                "momentum": -3.03,
+                "price": 44.26
+            },
+            {
+                "symbol": "009812.TW",
+                "momentum": -3.05,
+                "price": 12.32
+            },
+            {
+                "symbol": "00964.TW",
+                "momentum": -3.23,
+                "price": 12.92
+            },
+            {
+                "symbol": "00752.TW",
+                "momentum": -3.31,
+                "price": 20.62
+            },
+            {
+                "symbol": "00706L.TW",
+                "momentum": -3.38,
+                "price": 18.19
             },
             {
                 "symbol": "00684R.TW",
@@ -3564,489 +3609,479 @@
                 "price": 14.23
             },
             {
-                "symbol": "00907.TW",
-                "momentum": -3.49,
-                "price": 16.05
-            },
-            {
                 "symbol": "00625K.TW",
                 "momentum": -3.51,
                 "price": 8.17
             },
             {
-                "symbol": "009812.TW",
-                "momentum": -3.52,
-                "price": 12.26
-            },
-            {
-                "symbol": "00646.TW",
-                "momentum": -3.64,
-                "price": 73.25
-            },
-            {
-                "symbol": "00706L.TW",
-                "momentum": -3.7,
-                "price": 18.13
-            },
-            {
-                "symbol": "00964.TW",
-                "momentum": -3.75,
-                "price": 12.85
-            },
-            {
-                "symbol": "00752.TW",
-                "momentum": -4.06,
-                "price": 20.46
-            },
-            {
-                "symbol": "00668K.TW",
-                "momentum": -4.15,
-                "price": 18.02
-            },
-            {
-                "symbol": "00660.TW",
-                "momentum": -4.17,
-                "price": 43.74
-            },
-            {
-                "symbol": "00673R.TW",
-                "momentum": -4.58,
-                "price": 11.67
-            },
-            {
-                "symbol": "00981T.TW",
-                "momentum": -4.63,
-                "price": 11.03
-            },
-            {
-                "symbol": "00717.TW",
-                "momentum": -4.87,
-                "price": 13.48
-            },
-            {
                 "symbol": "00965.TW",
-                "momentum": -4.91,
-                "price": 22.9
-            },
-            {
-                "symbol": "00645.TW",
-                "momentum": -5.06,
-                "price": 53.85
-            },
-            {
-                "symbol": "009810.TW",
-                "momentum": -5.07,
-                "price": 19.63
-            },
-            {
-                "symbol": "00665L.TW",
-                "momentum": -5.1,
-                "price": 7.6
-            },
-            {
-                "symbol": "00654R.TW",
-                "momentum": -5.27,
-                "price": 6.42
+                "momentum": -3.63,
+                "price": 23.21
             },
             {
                 "symbol": "00971.TW",
-                "momentum": -5.39,
-                "price": 16.35
+                "momentum": -3.65,
+                "price": 16.65
             },
             {
-                "symbol": "00737.TW",
-                "momentum": -5.56,
-                "price": 36.69
+                "symbol": "009810.TW",
+                "momentum": -4.06,
+                "price": 19.84
+            },
+            {
+                "symbol": "00665L.TW",
+                "momentum": -4.1,
+                "price": 7.68
+            },
+            {
+                "symbol": "00981T.TW",
+                "momentum": -4.37,
+                "price": 11.06
+            },
+            {
+                "symbol": "00645.TW",
+                "momentum": -4.44,
+                "price": 54.2
             },
             {
                 "symbol": "00885.TW",
-                "momentum": -5.65,
-                "price": 17.01
+                "momentum": -4.59,
+                "price": 17.2
             },
             {
-                "symbol": "00757.TW",
-                "momentum": -5.93,
-                "price": 124.95
+                "symbol": "00737.TW",
+                "momentum": -4.66,
+                "price": 37.04
+            },
+            {
+                "symbol": "00668K.TW",
+                "momentum": -4.74,
+                "price": 17.91
             },
             {
                 "symbol": "009811.TW",
-                "momentum": -6.36,
-                "price": 12.22
+                "momentum": -4.75,
+                "price": 12.43
             },
             {
                 "symbol": "009813.TW",
-                "momentum": -6.56,
-                "price": 10.41
+                "momentum": -4.86,
+                "price": 10.6
+            },
+            {
+                "symbol": "00717.TW",
+                "momentum": -5.37,
+                "price": 13.41
+            },
+            {
+                "symbol": "00654R.TW",
+                "momentum": -5.71,
+                "price": 6.39
             },
             {
                 "symbol": "00736.TW",
-                "momentum": -6.57,
-                "price": 28.72
-            },
-            {
-                "symbol": "0061.TW",
-                "momentum": -6.65,
-                "price": 22.15
-            },
-            {
-                "symbol": "006207.TW",
-                "momentum": -7.01,
-                "price": 29.53
-            },
-            {
-                "symbol": "00961.TW",
-                "momentum": -7.47,
-                "price": 11.41
-            },
-            {
-                "symbol": "00636.TW",
-                "momentum": -7.51,
-                "price": 25.03
-            },
-            {
-                "symbol": "00939.TW",
-                "momentum": -7.77,
-                "price": 20.36
-            },
-            {
-                "symbol": "00635U.TW",
-                "momentum": -7.96,
-                "price": 37.34
-            },
-            {
-                "symbol": "00739.TW",
-                "momentum": -8.02,
-                "price": 24.94
-            },
-            {
-                "symbol": "00650L.TW",
-                "momentum": -8.08,
-                "price": 13.36
-            },
-            {
-                "symbol": "00934.TW",
-                "momentum": -8.19,
-                "price": 24.8
+                "momentum": -6.05,
+                "price": 28.88
             },
             {
                 "symbol": "00924.TW",
-                "momentum": -8.24,
-                "price": 29.75
+                "momentum": -6.33,
+                "price": 30.37
             },
             {
-                "symbol": "0055.TW",
-                "momentum": -8.25,
-                "price": 39.11
-            },
-            {
-                "symbol": "00731.TW",
-                "momentum": -8.73,
-                "price": 82.5
+                "symbol": "0061.TW",
+                "momentum": -6.35,
+                "price": 22.22
             },
             {
                 "symbol": "009800.TW",
-                "momentum": -8.75,
-                "price": 11.86
+                "momentum": -6.51,
+                "price": 12.15
             },
             {
-                "symbol": "00930.TW",
-                "momentum": -8.92,
-                "price": 20.14
+                "symbol": "00635U.TW",
+                "momentum": -6.55,
+                "price": 37.91
             },
             {
-                "symbol": "00932.TW",
-                "momentum": -9.28,
-                "price": 14.94
+                "symbol": "006207.TW",
+                "momentum": -7.04,
+                "price": 29.52
             },
             {
-                "symbol": "00899.TW",
-                "momentum": -9.5,
-                "price": 20.48
+                "symbol": "00961.TW",
+                "momentum": -7.06,
+                "price": 11.46
             },
             {
-                "symbol": "00918.TW",
-                "momentum": -9.56,
-                "price": 28.6
-            },
-            {
-                "symbol": "00730.TW",
-                "momentum": -9.66,
-                "price": 25.28
-            },
-            {
-                "symbol": "00636K.TW",
-                "momentum": -9.68,
-                "price": 7.57
-            },
-            {
-                "symbol": "009805.TW",
-                "momentum": -10.08,
-                "price": 13.48
-            },
-            {
-                "symbol": "00921.TW",
-                "momentum": -10.34,
-                "price": 19.82
-            },
-            {
-                "symbol": "009820.TW",
-                "momentum": -10.41,
-                "price": 8.76
-            },
-            {
-                "symbol": "00943.TW",
-                "momentum": -10.48,
-                "price": 17.54
-            },
-            {
-                "symbol": "00852L.TW",
-                "momentum": -10.5,
-                "price": 29.8
-            },
-            {
-                "symbol": "009819.TW",
-                "momentum": -10.52,
-                "price": 8.55
-            },
-            {
-                "symbol": "009801.TW",
-                "momentum": -10.59,
-                "price": 9.88
-            },
-            {
-                "symbol": "00657.TW",
-                "momentum": -10.79,
-                "price": 69.05
-            },
-            {
-                "symbol": "00770.TW",
-                "momentum": -10.79,
-                "price": 54.45
-            },
-            {
-                "symbol": "00919.TW",
-                "momentum": -10.8,
-                "price": 26.49
-            },
-            {
-                "symbol": "00900.TW",
-                "momentum": -10.87,
-                "price": 16.33
-            },
-            {
-                "symbol": "00940.TW",
-                "momentum": -11.24,
-                "price": 10.84
-            },
-            {
-                "symbol": "00938.TW",
-                "momentum": -11.36,
-                "price": 21.92
-            },
-            {
-                "symbol": "00640L.TW",
-                "momentum": -11.38,
-                "price": 91.7
-            },
-            {
-                "symbol": "00661.TW",
-                "momentum": -11.43,
-                "price": 75.0
-            },
-            {
-                "symbol": "00763U.TW",
-                "momentum": -11.52,
-                "price": 28.36
-            },
-            {
-                "symbol": "00936.TW",
-                "momentum": -11.62,
-                "price": 17.74
-            },
-            {
-                "symbol": "00783.TW",
-                "momentum": -11.66,
-                "price": 24.32
-            },
-            {
-                "symbol": "00915.TW",
-                "momentum": -11.79,
-                "price": 27.64
-            },
-            {
-                "symbol": "0056.TW",
-                "momentum": -11.92,
-                "price": 45.0
-            },
-            {
-                "symbol": "00647L.TW",
-                "momentum": -12.17,
-                "price": 116.75
-            },
-            {
-                "symbol": "00851.TW",
-                "momentum": -12.28,
-                "price": 59.4
-            },
-            {
-                "symbol": "00657K.TW",
-                "momentum": -12.61,
-                "price": 20.94
-            },
-            {
-                "symbol": "00878.TW",
-                "momentum": -12.62,
-                "price": 27.5
-            },
-            {
-                "symbol": "009818.TW",
-                "momentum": -12.63,
-                "price": 17.18
-            },
-            {
-                "symbol": "00982T.TW",
-                "momentum": -12.72,
-                "price": 12.46
-            },
-            {
-                "symbol": "00753L.TW",
-                "momentum": -12.94,
-                "price": 6.95
-            },
-            {
-                "symbol": "00712.TW",
-                "momentum": -12.96,
-                "price": 6.65
-            },
-            {
-                "symbol": "00944.TW",
-                "momentum": -13.1,
-                "price": 17.97
-            },
-            {
-                "symbol": "00989A.TW",
-                "momentum": -13.15,
-                "price": 14.74
-            },
-            {
-                "symbol": "00983A.TW",
-                "momentum": -13.22,
-                "price": 10.51
-            },
-            {
-                "symbol": "00643.TW",
-                "momentum": -13.87,
-                "price": 15.18
-            },
-            {
-                "symbol": "00910.TW",
-                "momentum": -13.95,
-                "price": 47.98
-            },
-            {
-                "symbol": "00986A.TW",
-                "momentum": -14.51,
-                "price": 12.09
-            },
-            {
-                "symbol": "00637L.TW",
-                "momentum": -14.73,
-                "price": 16.08
-            },
-            {
-                "symbol": "00920.TW",
-                "momentum": -14.91,
+                "symbol": "00939.TW",
+                "momentum": -7.36,
                 "price": 20.45
             },
             {
-                "symbol": "009809.TW",
-                "momentum": -15.2,
-                "price": 14.75
+                "symbol": "00636.TW",
+                "momentum": -7.4,
+                "price": 25.06
             },
             {
-                "symbol": "00633L.TW",
-                "momentum": -15.28,
-                "price": 38.44
+                "symbol": "00650L.TW",
+                "momentum": -7.53,
+                "price": 13.44
             },
             {
-                "symbol": "00655L.TW",
-                "momentum": -15.71,
-                "price": 26.65
+                "symbol": "009820.TW",
+                "momentum": -7.65,
+                "price": 9.03
             },
             {
-                "symbol": "00946.TW",
-                "momentum": -15.97,
-                "price": 12.14
+                "symbol": "009819.TW",
+                "momentum": -7.69,
+                "price": 8.82
+            },
+            {
+                "symbol": "009801.TW",
+                "momentum": -7.78,
+                "price": 10.19
+            },
+            {
+                "symbol": "00739.TW",
+                "momentum": -7.87,
+                "price": 24.98
+            },
+            {
+                "symbol": "00934.TW",
+                "momentum": -7.93,
+                "price": 24.87
+            },
+            {
+                "symbol": "00731.TW",
+                "momentum": -8.01,
+                "price": 83.15
+            },
+            {
+                "symbol": "00770.TW",
+                "momentum": -8.25,
+                "price": 56.0
+            },
+            {
+                "symbol": "00932.TW",
+                "momentum": -8.98,
+                "price": 14.99
+            },
+            {
+                "symbol": "0055.TW",
+                "momentum": -8.98,
+                "price": 38.8
+            },
+            {
+                "symbol": "00930.TW",
+                "momentum": -9.05,
+                "price": 20.11
+            },
+            {
+                "symbol": "00851.TW",
+                "momentum": -9.1,
+                "price": 61.55
+            },
+            {
+                "symbol": "00899.TW",
+                "momentum": -9.23,
+                "price": 20.54
+            },
+            {
+                "symbol": "00636K.TW",
+                "momentum": -9.44,
+                "price": 7.59
+            },
+            {
+                "symbol": "009818.TW",
+                "momentum": -9.47,
+                "price": 17.8
+            },
+            {
+                "symbol": "00730.TW",
+                "momentum": -9.59,
+                "price": 25.3
+            },
+            {
+                "symbol": "00918.TW",
+                "momentum": -9.65,
+                "price": 28.57
+            },
+            {
+                "symbol": "00852L.TW",
+                "momentum": -9.66,
+                "price": 30.08
+            },
+            {
+                "symbol": "00943.TW",
+                "momentum": -9.66,
+                "price": 17.7
+            },
+            {
+                "symbol": "009805.TW",
+                "momentum": -9.82,
+                "price": 13.52
+            },
+            {
+                "symbol": "00657.TW",
+                "momentum": -9.95,
+                "price": 69.7
+            },
+            {
+                "symbol": "00661.TW",
+                "momentum": -9.95,
+                "price": 76.25
+            },
+            {
+                "symbol": "00640L.TW",
+                "momentum": -10.17,
+                "price": 92.95
+            },
+            {
+                "symbol": "00938.TW",
+                "momentum": -10.31,
+                "price": 22.18
+            },
+            {
+                "symbol": "00647L.TW",
+                "momentum": -10.37,
+                "price": 119.15
+            },
+            {
+                "symbol": "00921.TW",
+                "momentum": -10.39,
+                "price": 19.81
+            },
+            {
+                "symbol": "00900.TW",
+                "momentum": -10.49,
+                "price": 16.4
+            },
+            {
+                "symbol": "00983A.TW",
+                "momentum": -10.74,
+                "price": 10.81
+            },
+            {
+                "symbol": "00783.TW",
+                "momentum": -10.75,
+                "price": 24.57
+            },
+            {
+                "symbol": "00919.TW",
+                "momentum": -10.76,
+                "price": 26.5
+            },
+            {
+                "symbol": "00915.TW",
+                "momentum": -10.84,
+                "price": 27.94
+            },
+            {
+                "symbol": "00940.TW",
+                "momentum": -10.91,
+                "price": 10.88
+            },
+            {
+                "symbol": "00712.TW",
+                "momentum": -11.13,
+                "price": 6.79
+            },
+            {
+                "symbol": "00989A.TW",
+                "momentum": -11.27,
+                "price": 15.06
+            },
+            {
+                "symbol": "00936.TW",
+                "momentum": -11.42,
+                "price": 17.78
+            },
+            {
+                "symbol": "00753L.TW",
+                "momentum": -11.68,
+                "price": 7.05
+            },
+            {
+                "symbol": "00657K.TW",
+                "momentum": -12.02,
+                "price": 21.08
+            },
+            {
+                "symbol": "00910.TW",
+                "momentum": -12.3,
+                "price": 48.9
+            },
+            {
+                "symbol": "00763U.TW",
+                "momentum": -12.46,
+                "price": 28.06
+            },
+            {
+                "symbol": "00878.TW",
+                "momentum": -12.72,
+                "price": 27.47
+            },
+            {
+                "symbol": "00982T.TW",
+                "momentum": -12.79,
+                "price": 12.45
+            },
+            {
+                "symbol": "0056.TW",
+                "momentum": -12.85,
+                "price": 44.52
+            },
+            {
+                "symbol": "00944.TW",
+                "momentum": -12.86,
+                "price": 18.02
+            },
+            {
+                "symbol": "00986A.TW",
+                "momentum": -12.89,
+                "price": 12.32
+            },
+            {
+                "symbol": "00643.TW",
+                "momentum": -13.13,
+                "price": 15.31
             },
             {
                 "symbol": "00708L.TW",
-                "momentum": -16.06,
-                "price": 53.7
+                "momentum": -13.4,
+                "price": 55.4
             },
             {
-                "symbol": "00401A.TW",
-                "momentum": -16.33,
-                "price": 10.68
+                "symbol": "00920.TW",
+                "momentum": -13.91,
+                "price": 20.69
             },
             {
                 "symbol": "00861.TW",
-                "momentum": -16.59,
-                "price": 71.2
+                "momentum": -14.25,
+                "price": 73.2
+            },
+            {
+                "symbol": "009809.TW",
+                "momentum": -14.57,
+                "price": 14.86
+            },
+            {
+                "symbol": "00637L.TW",
+                "momentum": -14.57,
+                "price": 16.11
             },
             {
                 "symbol": "00902.TW",
-                "momentum": -16.71,
-                "price": 10.36
+                "momentum": -14.78,
+                "price": 10.6
             },
             {
-                "symbol": "00929.TW",
-                "momentum": -16.98,
-                "price": 22.13
+                "symbol": "00633L.TW",
+                "momentum": -15.15,
+                "price": 38.5
             },
             {
-                "symbol": "00962.TW",
-                "momentum": -16.99,
-                "price": 11.16
+                "symbol": "00655L.TW",
+                "momentum": -15.61,
+                "price": 26.68
             },
             {
-                "symbol": "0057.TW",
-                "momentum": -17.17,
-                "price": 258.65
+                "symbol": "00762.TW",
+                "momentum": -15.73,
+                "price": 91.8
+            },
+            {
+                "symbol": "00893.TW",
+                "momentum": -15.87,
+                "price": 36.42
             },
             {
                 "symbol": "00903.TW",
-                "momentum": -17.31,
-                "price": 16.69
-            },
-            {
-                "symbol": "00692.TW",
-                "momentum": -17.32,
-                "price": 73.0
-            },
-            {
-                "symbol": "0051.TW",
-                "momentum": -17.42,
-                "price": 110.15
-            },
-            {
-                "symbol": "009816.TW",
-                "momentum": -17.42,
-                "price": 12.71
-            },
-            {
-                "symbol": "009808.TW",
-                "momentum": -17.46,
-                "price": 24.33
-            },
-            {
-                "symbol": "00639.TW",
-                "momentum": -17.53,
-                "price": 12.83
+                "momentum": -15.92,
+                "price": 16.97
             },
             {
                 "symbol": "00941.TW",
-                "momentum": -17.62,
-                "price": 21.3
+                "momentum": -16.0,
+                "price": 21.72
+            },
+            {
+                "symbol": "00692.TW",
+                "momentum": -16.01,
+                "price": 74.15
+            },
+            {
+                "symbol": "00946.TW",
+                "momentum": -16.11,
+                "price": 12.12
+            },
+            {
+                "symbol": "00895.TW",
+                "momentum": -16.31,
+                "price": 41.21
+            },
+            {
+                "symbol": "00962.TW",
+                "momentum": -16.54,
+                "price": 11.22
+            },
+            {
+                "symbol": "009816.TW",
+                "momentum": -16.58,
+                "price": 12.84
+            },
+            {
+                "symbol": "009808.TW",
+                "momentum": -16.61,
+                "price": 24.58
+            },
+            {
+                "symbol": "006208.TW",
+                "momentum": -16.91,
+                "price": 195.95
+            },
+            {
+                "symbol": "00639.TW",
+                "momentum": -16.95,
+                "price": 12.92
+            },
+            {
+                "symbol": "0057.TW",
+                "momentum": -16.96,
+                "price": 259.3
+            },
+            {
+                "symbol": "006203.TW",
+                "momentum": -17.07,
+                "price": 158.15
+            },
+            {
+                "symbol": "0050.TW",
+                "momentum": -17.08,
+                "price": 87.05
+            },
+            {
+                "symbol": "00929.TW",
+                "momentum": -17.09,
+                "price": 22.1
+            },
+            {
+                "symbol": "006204.TW",
+                "momentum": -17.11,
+                "price": 187.6
+            },
+            {
+                "symbol": "00850.TW",
+                "momentum": -17.5,
+                "price": 72.45
+            },
+            {
+                "symbol": "00401A.TW",
+                "momentum": -17.51,
+                "price": 10.53
             },
             {
                 "symbol": "00643K.TW",
@@ -4054,324 +4089,289 @@
                 "price": 2.98
             },
             {
-                "symbol": "00896.TW",
-                "momentum": -17.74,
-                "price": 21.18
-            },
-            {
-                "symbol": "00893.TW",
-                "momentum": -17.81,
-                "price": 35.58
-            },
-            {
-                "symbol": "006208.TW",
-                "momentum": -17.87,
-                "price": 193.7
-            },
-            {
-                "symbol": "0050.TW",
-                "momentum": -17.94,
-                "price": 86.15
-            },
-            {
-                "symbol": "006204.TW",
-                "momentum": -18.06,
-                "price": 185.45
-            },
-            {
-                "symbol": "006203.TW",
-                "momentum": -18.09,
-                "price": 156.2
-            },
-            {
-                "symbol": "00895.TW",
-                "momentum": -18.1,
-                "price": 40.33
-            },
-            {
-                "symbol": "00850.TW",
-                "momentum": -18.29,
-                "price": 71.75
-            },
-            {
-                "symbol": "00762.TW",
-                "momentum": -18.58,
-                "price": 88.7
+                "symbol": "0052.TW",
+                "momentum": -17.89,
+                "price": 50.35
             },
             {
                 "symbol": "00922.TW",
-                "momentum": -18.64,
-                "price": 31.25
+                "momentum": -17.94,
+                "price": 31.52
             },
             {
-                "symbol": "0052.TW",
-                "momentum": -18.92,
-                "price": 49.72
+                "symbol": "00896.TW",
+                "momentum": -18.09,
+                "price": 21.09
             },
             {
-                "symbol": "009802.TW",
-                "momentum": -18.94,
-                "price": 15.02
+                "symbol": "0051.TW",
+                "momentum": -18.43,
+                "price": 108.8
             },
             {
                 "symbol": "00912.TW",
-                "momentum": -18.95,
-                "price": 25.29
+                "momentum": -18.44,
+                "price": 25.45
             },
             {
                 "symbol": "00985A.TW",
-                "momentum": -19.27,
-                "price": 15.89
+                "momentum": -18.61,
+                "price": 16.02
+            },
+            {
+                "symbol": "009802.TW",
+                "momentum": -18.62,
+                "price": 15.08
             },
             {
                 "symbol": "009803.TW",
-                "momentum": -19.47,
-                "price": 16.26
-            },
-            {
-                "symbol": "009804.TW",
-                "momentum": -19.66,
-                "price": 17.75
+                "momentum": -18.68,
+                "price": 16.42
             },
             {
                 "symbol": "00923.TW",
-                "momentum": -19.84,
-                "price": 30.95
+                "momentum": -19.07,
+                "price": 31.25
             },
             {
-                "symbol": "00984A.TW",
-                "momentum": -20.04,
-                "price": 11.46
-            },
-            {
-                "symbol": "00891.TW",
-                "momentum": -20.15,
-                "price": 25.95
+                "symbol": "009804.TW",
+                "momentum": -19.07,
+                "price": 17.88
             },
             {
                 "symbol": "00892.TW",
-                "momentum": -20.68,
-                "price": 27.24
+                "momentum": -19.14,
+                "price": 27.77
+            },
+            {
+                "symbol": "00891.TW",
+                "momentum": -19.2,
+                "price": 26.26
             },
             {
                 "symbol": "00738U.TW",
-                "momentum": -20.69,
-                "price": 33.42
-            },
-            {
-                "symbol": "00728.TW",
-                "momentum": -21.0,
-                "price": 48.91
-            },
-            {
-                "symbol": "00905.TW",
-                "momentum": -21.23,
-                "price": 19.8
-            },
-            {
-                "symbol": "00999A.TW",
-                "momentum": -21.29,
-                "price": 7.96
-            },
-            {
-                "symbol": "00690.TW",
-                "momentum": -21.34,
-                "price": 57.6
-            },
-            {
-                "symbol": "00904.TW",
-                "momentum": -21.64,
-                "price": 29.71
-            },
-            {
-                "symbol": "00952.TW",
-                "momentum": -21.91,
-                "price": 12.93
-            },
-            {
-                "symbol": "00881.TW",
-                "momentum": -22.05,
-                "price": 37.53
-            },
-            {
-                "symbol": "00894.TW",
-                "momentum": -22.39,
-                "price": 33.86
-            },
-            {
-                "symbol": "00927.TW",
-                "momentum": -22.49,
-                "price": 26.88
-            },
-            {
-                "symbol": "00735.TW",
-                "momentum": -22.67,
-                "price": 78.05
-            },
-            {
-                "symbol": "00901.TW",
-                "momentum": -22.71,
-                "price": 27.28
-            },
-            {
-                "symbol": "00997A.TW",
-                "momentum": -23.26,
-                "price": 8.51
-            },
-            {
-                "symbol": "00670L.TW",
-                "momentum": -23.39,
-                "price": 146.0
-            },
-            {
-                "symbol": "00733.TW",
-                "momentum": -23.53,
-                "price": 49.9
+                "momentum": -19.6,
+                "price": 33.88
             },
             {
                 "symbol": "00830.TW",
-                "momentum": -23.61,
-                "price": 63.55
+                "momentum": -19.82,
+                "price": 66.7
             },
             {
-                "symbol": "00990A.TW",
-                "momentum": -23.68,
-                "price": 11.97
+                "symbol": "00670L.TW",
+                "momentum": -20.01,
+                "price": 152.45
             },
             {
-                "symbol": "00876.TW",
-                "momentum": -23.79,
-                "price": 66.5
+                "symbol": "00728.TW",
+                "momentum": -20.06,
+                "price": 49.49
             },
             {
-                "symbol": "00947.TW",
-                "momentum": -23.82,
-                "price": 25.95
+                "symbol": "00984A.TW",
+                "momentum": -20.11,
+                "price": 11.45
             },
             {
-                "symbol": "00400A.TW",
-                "momentum": -23.85,
-                "price": 10.28
+                "symbol": "00905.TW",
+                "momentum": -20.43,
+                "price": 20.0
             },
             {
                 "symbol": "00911.TW",
-                "momentum": -24.59,
-                "price": 39.86
+                "momentum": -20.45,
+                "price": 42.05
             },
             {
-                "symbol": "00980A.TW",
-                "momentum": -24.81,
-                "price": 16.44
+                "symbol": "00999A.TW",
+                "momentum": -20.5,
+                "price": 8.04
+            },
+            {
+                "symbol": "00690.TW",
+                "momentum": -20.52,
+                "price": 58.2
+            },
+            {
+                "symbol": "00876.TW",
+                "momentum": -20.93,
+                "price": 69.0
+            },
+            {
+                "symbol": "00904.TW",
+                "momentum": -21.25,
+                "price": 29.86
+            },
+            {
+                "symbol": "00881.TW",
+                "momentum": -21.32,
+                "price": 37.88
+            },
+            {
+                "symbol": "00735.TW",
+                "momentum": -21.48,
+                "price": 79.25
+            },
+            {
+                "symbol": "00997A.TW",
+                "momentum": -21.55,
+                "price": 8.7
+            },
+            {
+                "symbol": "00990A.TW",
+                "momentum": -21.71,
+                "price": 12.28
+            },
+            {
+                "symbol": "00952.TW",
+                "momentum": -21.97,
+                "price": 12.92
+            },
+            {
+                "symbol": "00901.TW",
+                "momentum": -22.08,
+                "price": 27.5
+            },
+            {
+                "symbol": "00927.TW",
+                "momentum": -22.09,
+                "price": 27.02
+            },
+            {
+                "symbol": "00894.TW",
+                "momentum": -22.34,
+                "price": 33.88
+            },
+            {
+                "symbol": "00400A.TW",
+                "momentum": -22.74,
+                "price": 10.43
+            },
+            {
+                "symbol": "00947.TW",
+                "momentum": -23.09,
+                "price": 26.2
             },
             {
                 "symbol": "00935.TW",
-                "momentum": -25.17,
-                "price": 41.61
+                "momentum": -24.29,
+                "price": 42.1
             },
             {
-                "symbol": "00913.TW",
-                "momentum": -25.24,
-                "price": 35.17
+                "symbol": "00733.TW",
+                "momentum": -24.44,
+                "price": 49.31
             },
             {
-                "symbol": "00403A.TW",
-                "momentum": -25.41,
-                "price": 7.37
+                "symbol": "00980A.TW",
+                "momentum": -24.49,
+                "price": 16.51
             },
             {
                 "symbol": "00988A.TW",
-                "momentum": -26.0,
-                "price": 12.02
+                "momentum": -24.64,
+                "price": 12.24
             },
             {
-                "symbol": "00982A.TW",
-                "momentum": -26.24,
-                "price": 14.93
+                "symbol": "00403A.TW",
+                "momentum": -24.7,
+                "price": 7.44
             },
             {
                 "symbol": "00954.TW",
-                "momentum": -26.72,
-                "price": 13.03
+                "momentum": -24.86,
+                "price": 13.36
             },
             {
                 "symbol": "00951.TW",
-                "momentum": -27.12,
-                "price": 10.35
+                "momentum": -25.57,
+                "price": 10.57
+            },
+            {
+                "symbol": "00913.TW",
+                "momentum": -26.02,
+                "price": 34.8
+            },
+            {
+                "symbol": "00982A.TW",
+                "momentum": -26.44,
+                "price": 14.89
             },
             {
                 "symbol": "00995A.TW",
-                "momentum": -27.59,
-                "price": 11.25
-            },
-            {
-                "symbol": "00992A.TW",
-                "momentum": -27.99,
-                "price": 11.44
-            },
-            {
-                "symbol": "00987A.TW",
-                "momentum": -28.47,
-                "price": 11.0
+                "momentum": -27.01,
+                "price": 11.34
             },
             {
                 "symbol": "00981A.TW",
-                "momentum": -28.72,
-                "price": 19.65
+                "momentum": -27.52,
+                "price": 19.98
+            },
+            {
+                "symbol": "00992A.TW",
+                "momentum": -27.68,
+                "price": 11.49
             },
             {
                 "symbol": "00994A.TW",
-                "momentum": -28.86,
-                "price": 11.07
+                "momentum": -28.22,
+                "price": 11.17
             },
             {
                 "symbol": "00993A.TW",
-                "momentum": -29.1,
-                "price": 8.73
+                "momentum": -28.37,
+                "price": 8.82
             },
             {
-                "symbol": "00909.TW",
-                "momentum": -31.16,
-                "price": 28.11
+                "symbol": "00987A.TW",
+                "momentum": -28.8,
+                "price": 10.95
             },
             {
                 "symbol": "00996A.TW",
-                "momentum": -31.28,
-                "price": 8.69
+                "momentum": -31.51,
+                "price": 8.66
+            },
+            {
+                "symbol": "00909.TW",
+                "momentum": -32.07,
+                "price": 27.74
             },
             {
                 "symbol": "00991A.TW",
-                "momentum": -32.79,
-                "price": 11.09
+                "momentum": -32.13,
+                "price": 11.2
             },
             {
                 "symbol": "00631L.TW",
-                "momentum": -36.83,
-                "price": 21.6
+                "momentum": -34.99,
+                "price": 22.23
             },
             {
                 "symbol": "00685L.TW",
-                "momentum": -37.62,
-                "price": 6.98
+                "momentum": -35.92,
+                "price": 7.17
             },
             {
                 "symbol": "00663L.TW",
-                "momentum": -38.06,
-                "price": 60.45
+                "momentum": -36.37,
+                "price": 62.1
             },
             {
                 "symbol": "00675L.TW",
-                "momentum": -38.4,
-                "price": 181.25
+                "momentum": -36.67,
+                "price": 186.35
             },
             {
                 "symbol": "00662.TW",
-                "momentum": -56.27,
-                "price": 21.85
+                "momentum": -55.33,
+                "price": 22.32
             },
             {
                 "symbol": "0053.TW",
-                "momentum": -90.05,
-                "price": 23.4
+                "momentum": -89.97,
+                "price": 23.6
             }
         ],
         "US_STOCKS_SP100": [
@@ -5731,27 +5731,12 @@
                 "price": 69.19
             },
             {
-                "symbol": "WBD",
-                "momentum": 0.0,
-                "price": 0.0
-            },
-            {
-                "symbol": "EA",
-                "momentum": 0.0,
-                "price": 0.0
-            },
-            {
-                "symbol": "KVUE",
-                "momentum": 0.0,
-                "price": 0.0
-            },
-            {
                 "symbol": "AVB",
                 "momentum": 0.0,
                 "price": 0.0
             },
             {
-                "symbol": "SVA",
+                "symbol": "WBD",
                 "momentum": 0.0,
                 "price": 0.0
             },
@@ -5761,12 +5746,27 @@
                 "price": 0.0
             },
             {
-                "symbol": "EQR",
+                "symbol": "PSKY",
                 "momentum": 0.0,
                 "price": 0.0
             },
             {
-                "symbol": "PSKY",
+                "symbol": "KVUE",
+                "momentum": 0.0,
+                "price": 0.0
+            },
+            {
+                "symbol": "EA",
+                "momentum": 0.0,
+                "price": 0.0
+            },
+            {
+                "symbol": "SVA",
+                "momentum": 0.0,
+                "price": 0.0
+            },
+            {
+                "symbol": "EQR",
                 "momentum": 0.0,
                 "price": 0.0
             },
@@ -8226,13 +8226,13 @@
         "CRYPTOCURRENCY": [
             {
                 "symbol": "ZEC-USD",
-                "momentum": 5.19,
-                "price": 719.17
+                "momentum": 3.68,
+                "price": 708.87
             },
             {
                 "symbol": "LEO-USD",
-                "momentum": 4.91,
-                "price": 9.65
+                "momentum": 3.26,
+                "price": 9.5
             },
             {
                 "symbol": "MNT-USD",
@@ -8241,140 +8241,140 @@
             },
             {
                 "symbol": "XAUT-USD",
-                "momentum": -5.12,
-                "price": 3707.19
+                "momentum": -5.64,
+                "price": 3686.91
             },
             {
                 "symbol": "PAXG-USD",
-                "momentum": -5.19,
-                "price": 3707.0
-            },
-            {
-                "symbol": "XMR-USD",
-                "momentum": -11.48,
-                "price": 345.97
+                "momentum": -5.75,
+                "price": 3685.28
             },
             {
                 "symbol": "TRX-USD",
-                "momentum": -12.39,
+                "momentum": -11.39,
                 "price": 0.28
             },
             {
+                "symbol": "XMR-USD",
+                "momentum": -11.79,
+                "price": 344.76
+            },
+            {
                 "symbol": "LTC-USD",
-                "momentum": -17.53,
-                "price": 40.18
+                "momentum": -19.02,
+                "price": 39.46
             },
             {
                 "symbol": "BCH-USD",
-                "momentum": -19.74,
-                "price": 185.48
+                "momentum": -19.59,
+                "price": 185.83
             },
             {
                 "symbol": "ETH-USD",
-                "momentum": -20.86,
-                "price": 1473.66
-            },
-            {
-                "symbol": "AVAX-USD",
-                "momentum": -22.75,
-                "price": 5.84
-            },
-            {
-                "symbol": "AR-USD",
-                "momentum": -23.53,
-                "price": 1.92
+                "momentum": -22.09,
+                "price": 1450.78
             },
             {
                 "symbol": "LINK-USD",
-                "momentum": -23.77,
-                "price": 7.21
+                "momentum": -24.22,
+                "price": 7.17
             },
             {
-                "symbol": "LUNC-USD",
-                "momentum": -24.82,
-                "price": 0.0
+                "symbol": "AR-USD",
+                "momentum": -24.42,
+                "price": 1.9
+            },
+            {
+                "symbol": "AVAX-USD",
+                "momentum": -24.69,
+                "price": 5.7
             },
             {
                 "symbol": "BNB-USD",
-                "momentum": -25.8,
-                "price": 450.65
-            },
-            {
-                "symbol": "XLM-USD",
-                "momentum": -26.39,
-                "price": 0.12
+                "momentum": -26.51,
+                "price": 446.35
             },
             {
                 "symbol": "ADA-USD",
-                "momentum": -26.67,
+                "momentum": -26.92,
                 "price": 0.12
             },
             {
-                "symbol": "M-USD",
-                "momentum": -26.68,
+                "symbol": "LUNC-USD",
+                "momentum": -27.21,
                 "price": 0.0
-            },
-            {
-                "symbol": "BTC-USD",
-                "momentum": -27.18,
-                "price": 47657.86
             },
             {
                 "symbol": "SHIB-USD",
-                "momentum": -28.0,
+                "momentum": -27.56,
                 "price": 0.0
             },
             {
+                "symbol": "M-USD",
+                "momentum": -27.93,
+                "price": 0.0
+            },
+            {
+                "symbol": "XLM-USD",
+                "momentum": -28.07,
+                "price": 0.12
+            },
+            {
+                "symbol": "BTC-USD",
+                "momentum": -28.45,
+                "price": 46821.12
+            },
+            {
+                "symbol": "CRO-USD",
+                "momentum": -29.42,
+                "price": 0.04
+            },
+            {
                 "symbol": "XRP-USD",
-                "momentum": -29.75,
+                "momentum": -30.26,
                 "price": 0.78
             },
             {
                 "symbol": "RENDER-USD",
-                "momentum": -31.09,
+                "momentum": -31.03,
                 "price": 1.06
             },
             {
                 "symbol": "SOL-USD",
-                "momentum": -31.29,
-                "price": 57.46
+                "momentum": -31.55,
+                "price": 57.24
             },
             {
                 "symbol": "HBAR-USD",
-                "momentum": -31.67,
-                "price": 0.05
-            },
-            {
-                "symbol": "CRO-USD",
-                "momentum": -33.76,
-                "price": 0.03
-            },
-            {
-                "symbol": "DOGE-USD",
-                "momentum": -33.77,
+                "momentum": -31.6,
                 "price": 0.05
             },
             {
                 "symbol": "DOT-USD",
-                "momentum": -34.63,
-                "price": 0.55
+                "momentum": -34.01,
+                "price": 0.56
+            },
+            {
+                "symbol": "DOGE-USD",
+                "momentum": -34.57,
+                "price": 0.05
             },
             {
                 "symbol": "ONDO-USD",
-                "momentum": -37.01,
+                "momentum": -37.24,
                 "price": 0.21
             },
             {
                 "symbol": "TON-USD",
-                "momentum": -54.48,
+                "momentum": -53.27,
                 "price": 0.0
             }
         ],
         "ALL_ASSETS": [
             {
                 "symbol": "2466.TW",
-                "momentum": 220.99,
-                "price": 371.0
+                "momentum": 231.37,
+                "price": 383.0
             },
             {
                 "symbol": "BWET",
@@ -8438,8 +8438,8 @@
             },
             {
                 "symbol": "1476.TW",
-                "momentum": 24.89,
-                "price": 394.0
+                "momentum": 24.73,
+                "price": 393.5
             },
             {
                 "symbol": "GEN",
@@ -8517,9 +8517,9 @@
                 "price": 311.3
             },
             {
-                "symbol": "LH",
-                "momentum": 20.15,
-                "price": 377.94
+                "symbol": "00875.TW",
+                "momentum": 20.34,
+                "price": 67.75
             }
         ]
     }
